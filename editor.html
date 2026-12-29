@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Editor — Carlos Chaves</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editor.css"></head>
+<body>
+<header class="topbar"><div class="nav-wrap"><a class="wordmark" href="index.html">Carlos Chaves<span>.</span></a><a href="index.html">Voltar ao portal</a></div></header>
+<main class="editor-shell">
+ <p class="eyebrow">ÁREA DE EDIÇÃO</p><h1>Editor de conteúdo</h1>
+ <p class="lead">Prepare suas publicações e baixe o arquivo de conteúdo. Para atualizar o portal, envie o arquivo ao seu repositório GitHub.</p>
+ <div class="editor-actions"><button class="primary" id="export">Baixar content.js</button><label class="secondary">Importar content.js<input type="file" id="import" accept=".js,.json"></label><button class="secondary" id="reset">Restaurar versão publicada</button></div>
+ <p id="status" role="status" aria-live="polite">As alterações ficam neste navegador até você exportar o arquivo.</p>
+ <section class="editor-block"><h2>Sobre você</h2><label for="about">Apresentação</label><textarea id="about" rows="4" maxlength="1200"></textarea></section>
+ <section class="editor-block" id="social-editor"><h2>Suas redes</h2><p>Links opcionais para os seus perfis.</p></section>
+ <section class="editor-block"><div class="block-head"><h2>Vídeos</h2><button class="secondary" data-add="videos">Adicionar vídeo</button></div><div id="videos-list"></div></section>
+ <section class="editor-block"><div class="block-head"><h2>Projetos</h2><button class="secondary" data-add="projects">Adicionar projeto</button></div><div id="projects-list"></div></section>
+ <section class="editor-block"><h2>Como publicar</h2><ol><li>Baixe o arquivo <strong>content.js</strong>.</li><li>No GitHub, abra o repositório do portal e escolha <strong>Add file → Upload files</strong>.</li><li>Envie o arquivo para a pasta publicada, substituindo o anterior, e confirme em <strong>Commit changes</strong>.</li><li>O GitHub Pages atualizará o site após a publicação.</li></ol><p>Este editor prepara arquivos locais. Ele não tem acesso à sua conta GitHub.</p></section>
+</main>
+<dialog id="edit-dialog"><form id="entry-form" class="dialog-body"><button type="button" id="cancel" aria-label="Cancelar">×</button><p class="eyebrow" id="form-label"></p><h2 id="form-title">Editar</h2>
+ <label for="entry-title">Título</label><input id="entry-title" maxlength="100" required>
+ <div id="platform-wrap"><label for="platform">Rede social</label><select id="platform"><option>YouTube</option><option>TikTok</option><option>Instagram</option></select></div>
+ <div id="category-wrap"><label for="category">Categoria</label><input id="category" maxlength="80" placeholder="Ex. Projeto pessoal"></div>
+ <label for="description">Descrição</label><textarea id="description" rows="3" maxlength="1200"></textarea>
+ <label for="url">Link HTTPS</label><input id="url" type="url" placeholder="https://" required>
+ <div id="cover-wrap"><label for="cover">URL da capa, opcional</label><input id="cover" type="url" placeholder="https://"></div>
+ <p id="form-error" role="alert"></p><button class="primary" type="submit">Salvar no rascunho</button>
+</form></dialog>
+<script src="content.js"></script><script src="editor.js"></script>
+</body></html>

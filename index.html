@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ef">
+<meta name="description" content="O espaço pessoal de Carlos Chaves. Conteúdos, projetos e ideias.">
+<title>Carlos Chaves — Espaço pessoal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#principal">Pular para o conteúdo</a>
+<header class="topbar">
+  <div class="nav-wrap">
+    <a class="wordmark" href="#inicio" aria-label="Carlos Chaves, início">Carlos Chaves<span>.</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span>＋</span></button>
+    <nav id="navigation" aria-label="Navegação principal">
+      <a href="#inicio" aria-current="location">Início</a>
+      <a href="#conteudos">Conteúdos</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </div>
+</header>
+<main id="principal">
+ <div class="journey" aria-hidden="true">
+  <svg id="journey-svg" preserveAspectRatio="none"><defs><clipPath id="hero-clip"><rect id="hero-clip-rect"/></clipPath><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="55%" stop-color="white"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="strand-mask" maskUnits="userSpaceOnUse"><rect id="mask-rect" fill="url(#fade)"/></mask></defs><g id="strands" clip-path="url(#hero-clip)" mask="url(#strand-mask)"></g><path id="track"/><path id="drawn"/><g id="cursor"><rect x="-7" y="-3" width="14" height="6" rx="3"/></g></svg>
+ </div>
+ <section class="hero section" id="inicio" data-section="Início">
+  <div class="hero-content">
+   <p class="eyebrow intro">ESPAÇO PESSOAL</p>
+   <h1><span>Carlos</span><span>Chaves<span class="period">.</span></span></h1>
+   <p class="hero-copy">Um espaço para compartilhar o que crio, descubro e aprendo.</p>
+   <a class="primary" href="#conteudos">Explorar conteúdos <span aria-hidden="true">↘</span></a>
+  </div>
+  <a class="scroll-hint" href="#conteudos"><span class="mouse-line"></span> Role para explorar</a>
+  <div class="hero-index" aria-hidden="true"><span>01</span> / 04</div>
+ </section>
+ <section class="section content-section" id="conteudos" data-section="Conteúdos">
+  <div class="section-heading reveal">
+   <div><p class="eyebrow">01 / PUBLICAÇÕES</p><h2>Conteúdos</h2></div>
+   <p>Vídeos e ideias que compartilho pelas redes.</p>
+  </div>
+  <div class="filters reveal" role="group" aria-label="Filtrar conteúdos">
+   <button class="filter active" data-filter="Todos" aria-pressed="true">Todos</button>
+   <button class="filter" data-filter="YouTube" aria-pressed="false">YouTube</button>
+   <button class="filter" data-filter="TikTok" aria-pressed="false">TikTok</button>
+   <button class="filter" data-filter="Instagram" aria-pressed="false">Instagram</button>
+  </div>
+  <div class="videos" id="videos">
+   <button class="video-card reveal" data-platform="YouTube" data-title="Ideias em movimento" data-desc="Um espaço para apresentar um vídeo mais longo, com contexto e uma ideia central.">
+    <span class="cover cover-one"><svg viewBox="0 0 300 160" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="230" cy="85" rx="66" ry="38" transform="rotate(-35 230 85)"/><ellipse cx="230" cy="85" rx="58" ry="30" transform="rotate(-35 230 85)"/><ellipse cx="230" cy="85" rx="50" ry="22" transform="rotate(-35 230 85)"/></g></svg><span class="play">▶</span></span>
+    <span class="card-meta">YouTube · Exemplo</span><strong>Ideias em movimento</strong>
+   </button>
+   <button class="video-card reveal" data-platform="TikTok" data-title="Uma descoberta rápida" data-desc="Uma publicação curta para compartilhar uma descoberta de forma direta.">
+    <span class="cover cover-two"><svg viewBox="0 0 300 160" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M0 140 Q70 0 150 80 T310 35"/><path d="M0 150 Q70 10 150 90 T310 45"/><path d="M0 160 Q70 20 150 100 T310 55"/><path d="M0 170 Q70 30 150 110 T310 65"/><path d="M0 180 Q70 40 150 120 T310 75"/></g></svg><span class="play">▶</span></span>
+    <span class="card-meta">TikTok · Exemplo</span><strong>Uma descoberta rápida</strong>
+   </button>
+   <button class="video-card reveal" data-platform="Instagram" data-title="Notas do cotidiano" data-desc="Uma ideia de vídeo para registrar experiências e pequenas reflexões.">
+    <span class="cover cover-three"><svg viewBox="0 0 300 160" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="130" y="30" width="125" height="95" rx="24" transform="rotate(-20 190 78)"/><rect x="140" y="35" width="105" height="85" rx="20" transform="rotate(-20 190 78)"/><rect x="150" y="40" width="85" height="75" rx="16" transform="rotate(-20 190 78)"/></g></svg><span class="play">▶</span></span>
+    <span class="card-meta">Instagram · Exemplo</span><strong>Notas do cotidiano</strong>
+   </button>
+  </div>
+  <p class="sample-note" id="content-note">Explore as publicações por plataforma.</p>
+ </section>
+ <section class="section projects-section" id="projetos" data-section="Projetos">
+  <div class="section-heading reveal"><div><p class="eyebrow">02 / CRIAÇÕES</p><h2>Projetos</h2></div><p>Iniciativas e trabalhos que ganham forma.</p></div>
+  <div class="project-list">
+   <button class="project-row reveal" data-title="Projeto pessoal" data-desc="Espaço reservado para apresentar um projeto pessoal, seus objetivos e os resultados alcançados."><span class="row-num">01</span><span><strong>Projeto pessoal</strong><small>Criação e experimentação · Exemplo</small></span><span class="row-arrow">↗</span></button>
+   <button class="project-row reveal" data-title="Projeto em colaboração" data-desc="Espaço reservado para apresentar uma iniciativa desenvolvida em colaboração."><span class="row-num">02</span><span><strong>Projeto em colaboração</strong><small>Trabalho colaborativo · Exemplo</small></span><span class="row-arrow">↗</span></button>
+  </div>
+ </section>
+ <section class="section about-section" id="sobre" data-section="Sobre">
+  <div class="about-inner reveal"><p class="eyebrow">03 / SOBRE</p><h2>Prazer, Carlos.</h2><p id="about-text">Este é meu espaço pessoal. Aqui reúno projetos, conteúdos e experiências que quero compartilhar ao longo do caminho.</p><div id="social-links" class="social-links"></div><a class="text-link" href="#inicio">Voltar ao início ↑</a></div>
+ </section>
+</main>
+<footer><span>Carlos Chaves.</span><a href="editor.html">Editor de conteúdo</a></footer>
+<dialog id="detail"><div class="dialog-body"><button id="close-detail" aria-label="Fechar">×</button><p class="eyebrow" id="detail-type">PRÉVIA</p><h2 id="detail-title"></h2><p id="detail-desc"></p><a class="primary" id="detail-link" target="_blank" rel="noopener noreferrer" hidden>Abrir publicação</a><p class="sample-note" id="detail-note" hidden>Exemplo ilustrativo. Adicione um link no editor.</p></div></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
